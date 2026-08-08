@@ -2,8 +2,7 @@
     import ExternalLink from "../../ExternalLink.svelte";
     import CollageJS from "../../CollageJs.svelte";
     import { getLayoutCtx } from "../../LayoutContext.svelte";
-    import Info from "@lucide/svelte/icons/info";
-    import SquareCheck from "@lucide/svelte/icons/square-check-big";
+    import { Info, SquareCheck } from "@lucide/svelte";
     import CollageJs from "../../CollageJs.svelte";
 
     getLayoutCtx().fileUrl = import.meta.url;

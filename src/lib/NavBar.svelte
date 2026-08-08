@@ -3,7 +3,7 @@
     import { Link, LinkContext } from '@svelte-router/core';
     import ExternalLink from './ExternalLink.svelte';
     import { getAppCtx } from '../AppCtx.svelte';
-    import Palette from '@lucide/svelte/icons/palette';
+    import { Palette } from '@lucide/svelte';
 
     const themes = ['royal', 'accent', 'nature', 'sky'] as const;
     let curTheme = $state(1);

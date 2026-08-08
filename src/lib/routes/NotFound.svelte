@@ -1,6 +1,6 @@
 <script lang="ts">
     import { getLayoutCtx } from "../LayoutContext.svelte";
-    import CircleOff from "@lucide/svelte/icons/circle-off";
+    import { CircleOff } from "@lucide/svelte";
 
     getLayoutCtx().fileUrl = import.meta.url;
 </script>

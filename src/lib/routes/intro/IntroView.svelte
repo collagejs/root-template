@@ -3,8 +3,7 @@
     import routerLogo from "@svelte-router/core/logo48";
     import projectStructure from "../../../assets/project-structure.txt?raw";
     import CollageJS from "../../CollageJs.svelte";
-    import Trash from "@lucide/svelte/icons/trash";
-    import Pyramid from "@lucide/svelte/icons/pyramid";
+    import { Trash, Pyramid } from "@lucide/svelte";
     import { getLayoutCtx } from "../../LayoutContext.svelte";
 
     getLayoutCtx().fileUrl = import.meta.url;
