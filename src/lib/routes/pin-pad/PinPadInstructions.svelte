@@ -1,7 +1,5 @@
 <script lang="ts">
     import CollageJs from "../../CollageJs.svelte";
-
-
 </script>
 
 <section>

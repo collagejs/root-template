@@ -13,6 +13,7 @@
     import { AppCtx, setAppCtx } from "./AppCtx.svelte";
     import { MediaQuery } from "svelte/reactivity";
     import './app.css';
+    import { importMap } from "@collagejs/vite-aim/im";
 
     // Setup for styling
     document.body.setAttribute("data-collagejs-theme", "");
@@ -36,9 +37,15 @@
 
     async function pingPinPadServer() {
         try {
-            const response = await fetch("http://localhost:6101", { method: "HEAD" });
+            if (!importMap) {
+                console.warn(`Import map module @collagejs/vite-aim/im not found`);
+            }
+            const url = importMap?.imports?.['@cjs-gallery/pinPad'] ?? 'http://localhost:6101/piece.js';
+            console.log(`Pinging PinPad server at ${url}`);
+            const response = await fetch(url, { method: "HEAD" });
             return true;
         } catch (error) {
+            console.warn("PinPad server not available:", error);
             return false;
         }
     }

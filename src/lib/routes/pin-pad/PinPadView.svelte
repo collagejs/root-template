@@ -3,7 +3,7 @@
     import { Piece, piece } from "@collagejs/svelte";
     import CollageJS from "../../CollageJs.svelte";
     import { getLayoutCtx } from "../../LayoutContext.svelte";
-    import LightBulb from "@lucide/svelte/icons/lightbulb";
+    import { Lightbulb } from "@lucide/svelte";
 
     getLayoutCtx().fileUrl = import.meta.url;
     const pinPad = pinPadPiece();
@@ -105,7 +105,7 @@
     </div>
 </div>
 <div class="tip" style:visibility={tipVisible ? "visible" : "hidden"}>
-    <LightBulb color="var(--cjs-primary)" /> You can use the keyboard to type the
+    <Lightbulb color="var(--cjs-primary)" /> You can use the keyboard to type the
     PIN if you focus on it.
 </div>
 <Piece
